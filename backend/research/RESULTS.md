@@ -11,3 +11,4 @@ No matching threshold tested, so no success rate claimed.
 Matching test, 20 LFW people, unseen model (same architecture, different training data). 
 Threshold 0.492. Matched before: 19/20. After protection and JPEG75: 6/20. 
 Face recognition only. Deepfakes and other systems not tested. 
+Audio baseline: clean 0.737, noise placeholder 0.727, different person 0.282. 
