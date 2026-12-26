@@ -5,3 +5,7 @@ pillow
 piexif
 numpy
 soundfile
+torch
+torchvision
+requests
+tqdm
